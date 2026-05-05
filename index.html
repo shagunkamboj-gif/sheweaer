@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SheWear - Redefining Elegance for Every Woman. Premium women's clothing brand offering ethnic wear, western wear, party wear and accessories.">
+    <title>SheWear | Redefining Elegance for Every Woman</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">She<span>Wear</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <!-- Dark Mode Toggle -->
+                <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <!-- Cart Icon -->
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== CART SIDEBAR ========== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Bag</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your bag is empty</p>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </aside>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle animate-on-scroll">— New Season Collection 2026 —</p>
+            <h1 class="hero-title animate-on-scroll">Redefining Elegance<br>for Every <span class="highlight">Woman</span></h1>
+            <p class="hero-description animate-on-scroll">Discover curated collections that blend timeless sophistication with modern style.</p>
+            <div class="hero-buttons animate-on-scroll">
+                <a href="#products" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+                <a href="#collections" class="btn btn-outline">Explore Collections</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== COLLECTIONS SECTION ========== -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-subtitle">Curated For You</p>
+                <h2 class="section-title">Our Collections</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="collections-grid">
+                <!-- Ethnic Wear -->
+                <div class="collection-card animate-on-scroll" data-delay="0">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&h=750&fit=crop" alt="Ethnic Wear Collection">
+                        <div class="card-overlay">
+                            <span class="card-tag">Trending</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Ethnic Wear</h3>
+                        <p>Traditional elegance reimagined</p>
+                        <a href="#products" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Western Wear -->
+                <div class="collection-card animate-on-scroll" data-delay="100">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&h=750&fit=crop" alt="Western Wear Collection">
+                        <div class="card-overlay">
+                            <span class="card-tag">New</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Western Wear</h3>
+                        <p>Chic &amp; contemporary styles</p>
+                        <a href="#products" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Party Wear -->
+                <div class="collection-card animate-on-scroll" data-delay="200">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=750&fit=crop" alt="Party Wear Collection">
+                        <div class="card-overlay">
+                            <span class="card-tag">Popular</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Party Wear</h3>
+                        <p>Glamour for every occasion</p>
+                        <a href="#products" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Accessories -->
+                <div class="collection-card animate-on-scroll" data-delay="300">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600&h=750&fit=crop" alt="Accessories Collection">
+                        <div class="card-overlay">
+                            <span class="card-tag">Must Have</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Accessories</h3>
+                        <p>Complete your look</p>
+                        <a href="#products" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURED PRODUCTS ========== -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-subtitle">Handpicked Styles</p>
+                <h2 class="section-title">Featured Products</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll" data-delay="0">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1590548784585-643d2b9f2925?w=400&h=500&fit=crop" alt="Silk Embroidered Kurta">
+                        <div class="product-actions">
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="quick-view-btn"><i class="far fa-eye"></i></button>
+                        </div>
+                        <span class="product-badge">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Silk Embroidered Kurta</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹2,499</span>
+                            <span class="product-original-price">₹3,999</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Silk Embroidered Kurta" data-price="2499" data-img="https://images.unsplash.com/photo-1590548784585-643d2b9f2925?w=100&h=100&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> Add to Bag
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll" data-delay="100">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&h=500&fit=crop" alt="Blush Pink Maxi Dress">
+                        <div class="product-actions">
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="quick-view-btn"><i class="far fa-eye"></i></button>
+                        </div>
+                        <span class="product-badge sale">-30%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Blush Pink Maxi Dress</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹3,299</span>
+                            <span class="product-original-price">₹4,699</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Blush Pink Maxi Dress" data-price="3299" data-img="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=100&h=100&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> Add to Bag
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll" data-delay="200">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=400&h=500&fit=crop" alt="Designer Clutch Bag">
+                        <div class="product-actions">
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="quick-view-btn"><i class="far fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Designer Clutch Bag</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹1,899</span>
+                            <span class="product-original-price">₹2,499</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Designer Clutch Bag" data-price="1899" data-img="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=100&h=100&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> Add to Bag
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll" data-delay="0">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=500&fit=crop" alt="Floral A-Line Skirt">
+                        <div class="product-actions">
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="quick-view-btn"><i class="far fa-eye"></i></button>
+                        </div>
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Floral A-Line Skirt</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹1,599</span>
+                            <span class="product-original-price">₹2,199</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Floral A-Line Skirt" data-price="1599" data-img="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=100&h=100&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> Add to Bag
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll" data-delay="100">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=500&fit=crop" alt="Gold Statement Necklace">
+                        <div class="product-actions">
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="quick-view-btn"><i class="far fa-eye"></i></button>
+                        </div>
+                        <span class="product-badge sale">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Gold Statement Necklace</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹4,999</span>
+                            <span class="product-original-price">₹6,299</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Gold Statement Necklace" data-price="4999" data-img="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=100&h=100&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> Add to Bag
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll" data-delay="200">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?w=400&h=500&fit=crop" alt="Linen Co-ord Set">
+                        <div class="product-actions">
+                            <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="quick-view-btn"><i class="far fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-name">Linen Co-ord Set</h4>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹2,799</span>
+                            <span class="product-original-price">₹3,499</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Linen Co-ord Set" data-price="2799" data-img="https://images.unsplash.com/photo-1495385794356-15371f348c31?w=100&h=100&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> Add to Bag
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT US ========== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&h=750&fit=crop" alt="About SheWear">
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-content animate-on-scroll">
+                    <p class="section-subtitle">Our Story</p>
+                    <h2 class="section-title">Empowering Women Through Fashion</h2>
+                    <div class="title-divider left"></div>
+                    <p class="about-text">At <strong>SheWear</strong>, we believe that every woman deserves to feel confident, beautiful, and empowered. Born from a passion for timeless elegance, our brand blends traditional craftsmanship with contemporary design to create pieces that celebrate femininity in all its forms.</p>
+                    <p class="about-text">From the rich textures of ethnic wear to the sleek lines of modern western fashion, each piece in our collection is thoughtfully curated to help you express your unique style. We are committed to sustainable fashion, ethical sourcing, and making luxury accessible to every woman.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="50">0</span><span class="stat-suffix">K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="200">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Unique Designs</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Cities Served</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-subtitle">What They Say</p>
+                <h2 class="section-title">Customer Love</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"SheWear has completely transformed my wardrobe. The quality is exceptional and the designs are stunning!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div><strong>Priya Sharma</strong><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll" data-delay="100">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Absolutely love the ethnic collection! Perfect blend of tradition and modernity. My go-to brand now."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div><strong>Ananya Patel</strong><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll" data-delay="200">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p>"The attention to detail in every piece is remarkable. Fast delivery and beautiful packaging too!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div><strong>Ritu Kapoor</strong><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <p class="section-subtitle">Get In Touch</p>
+                <h2 class="section-title">Contact Us</h2>
+                <div class="title-divider"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <h3>We'd Love to Hear From You</h3>
+                    <p>Have a question, suggestion, or just want to say hello? Drop us a message and we'll get back to you within 24 hours.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div><strong>Email</strong><br>hello@shewear.com</div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div><strong>Phone</strong><br>+91 98765 43210</div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div><strong>Address</strong><br>123 Fashion Street, Mumbai, India</div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form animate-on-scroll" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="formName" placeholder=" " required>
+                        <label for="formName">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" placeholder=" " required>
+                        <label for="formEmail">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" rows="5" placeholder=" " required></textarea>
+                        <label for="formMessage">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <p class="form-success" id="formSuccess">Thank you! Your message has been sent successfully. ✨</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">She<span>Wear</span></a>
+                    <p>Redefining elegance for the modern woman. Premium fashion that empowers confidence.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns &amp; Exchange</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for exclusive offers and new arrivals.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SheWear. All rights reserved. Crafted with <i class="fas fa-heart"></i> in India.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item added to bag!</span>
+    </div>
+
+    <!-- ========== AI CHATBOT WIDGET ========== -->
+    <div class="chatbot-widget" id="chatbotWidget">
+        <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open AI Chat Assistant">
+            <i class="fas fa-comments chatbot-icon-open"></i>
+            <i class="fas fa-times chatbot-icon-close"></i>
+            <span class="chatbot-pulse"></span>
+        </button>
+        <div class="chatbot-panel" id="chatbotPanel">
+            <div class="chatbot-panel-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <h4>SheWear Assistant</h4>
+                        <span class="chatbot-status"><span class="status-dot"></span> Online</span>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="chatbotClose" aria-label="Close chat">
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+            <div class="chatbot-iframe-wrapper">
+                <iframe
+                    id="chatbotIframe"
+                    src="about:blank"
+                    data-src="https://www.chatbase.co/chatbot-iframe/AzwBzZeaOzgH7RHPxxaDP"
+                    width="100%"
+                    style="height: 100%; min-height: 450px; border: none;"
+                    frameborder="0"
+                    allow="microphone"
+                ></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
